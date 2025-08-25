@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-900 font-sans">
+  <nav class="bg-gray-900 text-white py-4">
+    <div class="container mx-auto flex justify-between items-center px-4">
+      <h1 class="text-xl font-bold">The Explorer</h1>
+      <ul class="flex space-x-6 text-sm uppercase">
+        <li><a href="#" class="hover:text-blue-400">News</a></li>
+        <li><a href="#" class="hover:text-blue-400">Opinion</a></li>
+        <li><a href="#" class="hover:text-blue-400">Science</a></li>
+        <li><a href="#" class="hover:text-blue-400">Life</a></li>
+        <li><a href="#" class="hover:text-blue-400">Travel</a></li>
+        <li><a href="#" class="hover:text-blue-400">Moneys</a></li>
+        <li><a href="#" class="hover:text-blue-400">Art & Design</a></li>
+        <li><a href="#" class="hover:text-blue-400">Sports</a></li>
+        <li><a href="#" class="hover:text-blue-400">People</a></li>
+        <li><a href="#" class="hover:text-blue-400">Health</a></li>
+        <li><a href="#" class="hover:text-blue-400">Education</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="bg-gray-900 text-white py-10">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row gap-8">
+      <div class="md:w-2/3">
+        <div class="bg-cover bg-center h-96 rounded-lg relative overflow-hidden" style="background-image: url('./img/img.png');">
+          <div class="absolute inset-0 bg-black bg-opacity-50 p-6 flex flex-col justify-end">
+            <p class="text-sm text-gray-300 mb-2">DESTINATIONS</p>
+            <h2 class="text-3xl font-bold mb-4">In Southeast England, White Cliffs and Fish</h2>
+            <p class="mb-4 text-sm text-gray-300">By Benjamin Turner · Traveler</p>
+            <a href="#" class="bg-blue-500 text-white px-6 py-2 rounded-full text-sm w-fit hover:bg-blue-600 transition">Read more →</a>
+          </div>
+        </div>
+      </div>
+      <div class="md:w-1/3 bg-white text-black rounded-lg p-4">
+        <h3 class="font-semibold mb-4 text-sm uppercase text-gray-500">Recommended for you</h3>
+        <ul class="space-y-4 text-sm">
+          <li>
+            <span class="text-green-600 font-semibold">FOOD</span><br>
+            For Chicken-Fried Steak, Too Much Is Just Enough
+          </li>
+          <li>
+            <span class="text-blue-600 font-semibold">CARS</span><br>
+            Storm Has Car Dealers Doing Swift Business
+          </li>
+          <li>
+            <span class="text-red-600 font-semibold">MOVIES</span><br>
+            War Is Hell? In New Military Dramas, It's One-Dimensional
+          </li>
+          <li>
+            <span class="text-orange-600 font-semibold">NFL</span><br>
+            11 surprising stat rankings for active NFL players
+          </li>
+          <li>
+            <span class="text-purple-600 font-semibold">TECH REVIEWS</span><br>
+            The bookcases you can buy online and assemble yourself
+          </li>
+        </ul>
+      </div>
+    </div>
+  </main>
+  <section class="container mx-auto px-4 py-12 grid md:grid-cols-3 gap-6">
+    <div class="col-span-2 bg-white p-6 rounded-lg shadow">
+      <h2 class="text-lg font-bold mb-2">The joy of replicas: A 5 million car for $50,000</h2>
+      <p class="text-sm text-gray-600 mb-4">The 31-year-old self-taught engineer and former amateur racer spends his days building artful recreations of most iconic sports cars.</p>
+      <div class="flex items-center justify-between text-sm text-gray-500">
+         <img src="./img/sec_pic1.png" alt="" class="w-full h-48 object-cover">
+        <span>By Jessica Miller</span>
+        <span> 342</span>
+      </div>
+    </div>
+    <div class="bg-white rounded-lg shadow overflow-hidden">
+      <div class="p-2">
+        <span class="bg-green-600 text-white px-2 py-1 text-xs rounded">Popular</span>
+      </div>
+      <img src="./img/sec_pic2.png" alt="" class="w-full h-48 object-cover">
+      <div class="p-4">
+        <h3 class="font-semibold text-md mb-1">INVISIBLE INK: THE WEIRD WORLD OF TATTOO REMOVAL IN PICTURES</h3>
+        <p class="text-sm text-gray-600 mb-2">By Sarah Jenkins</p>
+        <div class="flex gap-4 text-gray-500 text-xs">
+        </div>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 col-span-3 gap-6 mt-6">
+      <div class="bg-white p-4 rounded-lg shadow">
+        <img src="./img/sec_pic3.png" class="w-full h-40 object-cover rounded mb-2">
+        <p class="font-semibold">200+ Doomed Cats Saved From Euthanization</p>
+      </div>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <p class="text-blue-600 font-semibold underline">Is Coffee Bad for Bones?</p>
+        <p class="text-sm text-gray-500 mt-2">Oct 15</p>
+      </div>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <p class="font-semibold">What We Manufacture</p>
+        <p class="text-sm text-gray-500 mt-2">Oct 14</p>
+      </div>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <p class="font-semibold">It's a Stressful World</p>
+        <p class="text-sm text-gray-500 mt-2">Can a cruise skeptic enjoy four days on the sea with his family and a bunch of princesses?</p>
+      </div>
+      <div class="bg-white p-4 rounded-lg shadow">
+        <p class="font-semibold">A Treat for Lemon Lovers</p>
+        <p class="text-sm text-gray-500 mt-2">This tangerine, ginger and chocolate tart has verve, depth and a hint of spice</p>
+        <p class="text-sm text-gray-400 mt-2">Oct 13</p>
+      </div>
+
+      <div class="bg-white p-4 rounded-lg shadow">
+        <p class="font-semibold">A Treat for Lemon Lovers</p>
+        <p class="text-sm text-gray-500 mt-2">This tangerine, ginger and chocolate tart has verve, depth and a hint of spice</p>
+        <p class="text-sm text-gray-400 mt-2">Oct 13</p>
+      </div>
+    </div>
+  </section>
+  <div class="bg-white py-10 px-4 md:px-16 grid grid-cols-1 lg:grid-cols-3 gap-10">
+  <div class="lg:col-span-2 space-y-8">
+    <div class="flex flex-col md:flex-row gap-6">
+      <img src="./img/box1.png" alt="Flight" class="w-full md:w-48 h-32 object-cover rounded-md">
+      <div>
+        <p class="text-xs uppercase text-blue-600 font-semibold">Flights</p>
+        <h2 class="text-lg font-semibold text-gray-800 hover:underline">
+          Passengers Suffer as Crowded Field Puts Pressure on Europe’s Airlines
+        </h2>
+        <div class="text-sm text-gray-500 flex gap-4 mt-2">
+          <span>Aug 6</span>
+          <span>362</span>
+          <span>830</span>
+        </div>
+      </div>
+    </div>
+    <div class="flex flex-col md:flex-row gap-6">
+      <img src="./img/box2.png" alt="Food" class="w-full md:w-48 h-32 object-cover rounded-md">
+      <div>
+        <p class="text-xs uppercase text-green-600 font-semibold">Food</p>
+        <h2 class="text-lg font-semibold text-gray-800 hover:underline">
+          Three Courses, 20 Euros: The Affordable Dining Renaissance in Paris
+        </h2>
+        <div class="text-sm text-gray-500 flex gap-4 mt-2">
+          <span>Oct 7</span>
+          <span>127</span>
+          <span>129</span>
+        </div>
+      </div>
+    </div>
+    <div class="flex flex-col md:flex-row gap-6">
+      <img src="./img/box3.png" alt="Science" class="w-full md:w-48 h-32 object-cover rounded-md">
+      <div>
+        <p class="text-xs uppercase text-red-600 font-semibold">Science</p>
+        <h2 class="text-lg font-semibold text-gray-800 hover:underline">
+          Watch the High-Flying Physics of a Plant’s Exploding Fruits
+        </h2>
+        <div class="text-sm text-gray-500 flex gap-4 mt-2">
+          <span>Oct 11</span>
+          <span>330</span>
+          <span>234</span>
+        </div>
+      </div>
+    </div>
+    <div class="flex flex-col md:flex-row gap-6">
+      <img src="./img/box4.png" alt="Health" class="w-full md:w-48 h-32 object-cover rounded-md">
+      <div>
+        <p class="text-xs uppercase text-teal-600 font-semibold">Health</p>
+        <h2 class="text-lg font-semibold text-gray-800 hover:underline">
+          How the Shape of Your Ears Affects What You Hear
+        </h2>
+        <div class="text-sm text-gray-500 flex gap-4 mt-2">
+        </div>
+      </div>
+    </div>
+    <div class="flex flex-col md:flex-row gap-6">
+      <img src="./img/box5.png" alt="Climate" class="w-full md:w-48 h-32 object-cover rounded-md">
+      <div>
+        <p class="text-xs uppercase text-red-600 font-semibold">Science</p>
+        <h2 class="text-lg font-semibold text-gray-800 hover:underline">
+          Forests Protect the Climate. A Future With More Storms Would Mean Trouble.
+        </h2>
+        <div class="text-sm text-gray-500 flex gap-4 mt-2">
+          <span>Oct 22</span>
+          <span>85</span>
+          <span>62</span>
+        </div>
+      </div>
+    </div>
+    <div class="flex flex-col md:flex-row gap-6">
+      <img src="./img/box6.png" alt="Art & Design" class="w-full md:w-48 h-32 object-cover rounded-md">
+      <div>
+        <p class="text-xs uppercase text-purple-600 font-semibold">Art & Design</p>
+        <h2 class="text-lg font-semibold text-gray-800 hover:underline">
+          New Contemporary Institute Reverberates in Richmond’s Historic Landscape
+        </h2>
+        <div class="text-sm text-gray-500 flex gap-4 mt-2">
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="bg-gray-50 rounded-lg p-4 space-y-4 shadow-sm">
+    <h3 class="font-semibold text-gray-700 text-lg">Recommended for you</h3>
+    <ul class="space-y-3 text-sm text-gray-600">
+        <li class="hover:underline">Office Meetings Leave the Office <span class="block text-xs text-gray-400">15 mins read</span></li>
+      <li class="hover:underline">Experimental Vocal Music in Brooklyn <span class="block text-xs text-gray-400">21 mins read</span></li>
+      <li class="hover:underline">Google’s Influence on Think Tanks <span class="block text-xs text-gray-400">29 mins read</span></li>
+      <li class="hover:underline">Homes for Sale in NYC <span class="block text-xs text-gray-400">35 mins read</span></li>
+      <li class="hover:underline">Are You There, Dad? It’s Me, Alice <span class="block text-xs text-gray-400">45 mins read</span></li>
+      <li class="hover:underline">The New Punk Look: Angry Yet Colorful <span class="block text-xs text-gray-400">52 mins read</span></li>
+      <li class="hover:underline">Sunday Best in Harlem and Brooklyn <span class="block text-xs text-gray-400">2 hours</span></li>
+    </ul>
+    <a href="#" class="text-blue-600 font-semibold hover:underline text-sm">Read more</a>
+  </aside>
+</div>
+<div class="bg-gray-900 text-white py-16 px-4 md:px-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+  <div class="md:col-span-2 relative bg-cover bg-center rounded-lg h-80 p-6 flex flex-col justify-end" style="background-image: url('./img/box7.png');">
+    <span class="absolute top-4 left-4 bg-red-600 text-xs uppercase font-bold px-2 py-1 rounded">Hot</span>
+    <div>
+      <p class="text-sm">By Sarah Jenkins</p>
+      <h2 class="text-2xl font-bold leading-tight mt-2">Readers' Choice winners: Your wine country favorites</h2>
+      <a href="#" class="inline-block mt-4 bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium px-4 py-2 rounded">Watch photos 26</a>
+    </div>
+  </div>
+  <div class="bg-blue-100 text-gray-800 rounded-lg p-6 flex flex-col justify-between">
+    <div class="flex gap-4">
+      <img src="./img/box8.png" alt="Interview" class="w-20 h-20 rounded-full object-cover">
+      <div>
+        <h3 class="text-lg font-semibold">Had a Job Interview but No Callback? Here’s What to Do</h3>
+        <a href="#" class="text-blue-600 font-semibold text-sm mt-2 inline-block">Read more →</a>
+      </div>
+    </div>
+  </div>
+  <div class="md:col-span-1 space-y-4">
+    <div class="bg-white text-gray-900 rounded-lg p-4 shadow">
+      <p class="text-base font-semibold">Is Coffee Bad for Bones?</p>
+      <p class="text-sm text-gray-500 mt-1">Oct 15</p>
+    </div>
+    <div class="bg-white text-gray-900 rounded-lg p-4 shadow">
+      <p class="text-base font-semibold">What We Manufacture</p>
+      <p class="text-sm text-gray-500 mt-1">Oct 14</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>
